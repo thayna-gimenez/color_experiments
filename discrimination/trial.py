@@ -5,7 +5,7 @@ from common.data import end_session
 
 # Executa um trial de discriminação cromática, mostrando um par de estímulos e registrando a resposta do participante.
 def run_trial(display, keyboard, sti1, sti2, position_sti1):
-    display.fixate_for(config.FIXACAO_DISCRIMINACAO)
+    display.fixate_for(config.DISCRIMINATION_TIME)
 
     if position_sti1 == "left":
         left, right = sti1, sti2
@@ -15,13 +15,13 @@ def run_trial(display, keyboard, sti1, sti2, position_sti1):
     keyboard.clearEvents()
     display.show_pair(left, right, clock=keyboard.clock)
 
-    valid_keys = [config.DISCRIMINATION_KEYS] + [config.EXIT_KEY]
+    valid_keys = list(config.DISCRIMINATION_KEYS) + [config.EXIT_KEY]
     keys = keyboard.waitKeys(keyList=valid_keys, waitRelease=False, clear=False)[0]
 
     if keys.name == config.EXIT_KEY:
         end_session()
 
-    display.blank_for(config.INTERVALO_DISCRIMINACAO)
+    display.blank_for(config.BREAK_TIME)
 
     return {
         "response": config.DISCRIMINATION_KEYS[keys.name],

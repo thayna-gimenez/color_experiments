@@ -21,7 +21,7 @@ INSTRUCTIONS = (
     "Você verá duas cores lado a lado.\n\n"
     "Pressione a tecla:\n"
     + "\n".join(f"{tecla.upper()}  se forem {resposta}"
-                for tecla, resposta in config.TECLAS_DISCRIMINACAO.items())
+                for tecla, resposta in config.DISCRIMINATION_KEYS.items())
     + "\n\nResponda o mais rápido e corretamente possível.\n\n"
     "Pressione ESPAÇO para começar."
 )
@@ -53,13 +53,13 @@ def main():
 
     # 4. Janela experimental
     display = Display()
-    keyboard = keyboard.Keyboard()
+    kb = keyboard.Keyboard()
     logging.exp(f"Taxa de atualização medida: {display.fps:.2f} Hz")
     display.show_message(INSTRUCTIONS)
 
     # Roda e salva cada trial, na ordem da sequência sorteada em randomization.py 
     for trial in trials_sequence:
-        result = run_trial(display, keyboard, stimuli_per_id[trial["stimulus_A"]], stimuli_per_id[trial["stimulus_B"]], trial["position_A"],)
+        result = run_trial(display, kb, stimuli_per_id[trial["stimulus_A"]], stimuli_per_id[trial["stimulus_B"]], trial["position_A"],)
         data.save_trial({ 
             "participant_id": participant_id,
             "trial": trial["trial"],
