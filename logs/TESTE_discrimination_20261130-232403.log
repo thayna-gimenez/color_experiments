@@ -1,0 +1,333 @@
+12.5964 	EXP 	Sessão iniciada: TESTE | discrimination | versão v0.1
+12.5989 	EXP 	Seed: 189298120, Trials: 60
+12.6000 	WARNING 	Monitor specification not found. Creating a temporary one...
+15.1462 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001F570E90970>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001F570E90A30>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([128, 128, 128]), colorSpace='rgb255', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001F56FB2F9A0>, multiSample=False, name='window1', numSamples=2, pos=(0, 0), screen=0, size=array([1920, 1080]), stencilBits=0, stereo=False, title='PsychoPy', units='deg', useFBO=False, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+15.1463 	EXP 	window1: backgroundImage = None
+15.1463 	EXP 	window1: backgroundFit = 'cover'
+15.1463 	EXP 	Added new global key event: sair
+15.1482 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+15.1482 	EXP 	window1: recordFrameIntervals = False
+15.3131 	EXP 	window1: recordFrameIntervals = True
+16.9817 	EXP 	window1: recordFrameIntervals = False
+16.9818 	EXP 	Screen (0) actual frame rate measured at 59.99Hz
+17.0362 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([0., 0., 0.]), colorSpace='rgb255', contrast=1.0, depth=0, draggable=False, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=np.float64(1.0), italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='deg', win=Window(...), wrapWidth=15.0)
+17.0368 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([0., 0., 0.]), colorSpace='rgb255', contrast=1.0, depth=0, draggable=False, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.8, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='deg', win=Window(...), wrapWidth=30)
+17.0372 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([0., 0., 0.]), colorSpace='rgb255', contrast=1.0, depth=0, draggable=False, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.8, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -4.]), rgb=UNKNOWN, text='', units='deg', win=Window(...), wrapWidth=15.0)
+17.0384 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb255', contrast=None, depth=0, draggable=False, fillColor=array([255., 255., 255.]), fillColorSpace='rgb255', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([128., 128., 128.]), lineColorSpace='rgb255', lineRGB=array([0, 0, 0]), lineWidth=1.5, name='unnamed Rect', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([4., 4.]), units='deg', vertices=ndarray(...), win=Window(...))
+17.0393 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb255', contrast=None, depth=0, draggable=False, fillColor=array([255., 255., 255.]), fillColorSpace='rgb255', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([128., 128., 128.]), lineColorSpace='rgb255', lineRGB=array([0, 0, 0]), lineWidth=1.5, name='unnamed Rect', opacity=1, ori=0.0, pos=array([-3.,  0.]), size=array([4., 4.]), units='deg', vertices=ndarray(...), win=Window(...))
+17.0404 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb255', contrast=None, depth=0, draggable=False, fillColor=array([255., 255., 255.]), fillColorSpace='rgb255', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([128., 128., 128.]), lineColorSpace='rgb255', lineRGB=array([0, 0, 0]), lineWidth=1.5, name='unnamed Rect', opacity=1, ori=0.0, pos=array([3., 0.]), size=array([4., 4.]), units='deg', vertices=ndarray(...), win=Window(...))
+17.8505 	EXP 	Taxa de atualização medida: 59.99 Hz
+17.8827 	EXP 	unnamed TextStim: height = np.float64(0.8)
+17.8827 	EXP 	unnamed TextStim: height = np.float64(0.8)
+17.8827 	EXP 	unnamed TextStim: height = np.float64(0.8)
+17.8827 	EXP 	unnamed TextStim: text = 'Bem-vindo(a) ao experimento de discriminação cromática!\n\nVocê verá duas cores lado a lado.\n\nPressione a tecla:\nI  se forem IGUAIS\nD  se forem DIFERENTES\n\nResponda o mais rápido e corretamente possível.\n\nPressione ESPAÇO para começar.'
+20.7916 	DATA 	Keypress: space
+21.3027 	EXP 	unnamed Rect: fillColor = (123, 81, 39)
+21.3027 	EXP 	unnamed Rect: fillColor = (136, 90, 39)
+22.8644 	EXP 	Device response: <KeyPress from None: t=22.860871000011684, value=d, duration=None>
+22.8647 	DATA 	Keypress: d
+23.3592 	DATA 	trial 1 salvo
+23.8724 	EXP 	unnamed Rect: fillColor = (101, 136, 58)
+23.8724 	EXP 	unnamed Rect: fillColor = (92, 138, 62)
+25.4755 	EXP 	Device response: <KeyPress from None: t=25.474942600005306, value=d, duration=None>
+25.4760 	DATA 	Keypress: d
+25.9782 	DATA 	trial 2 salvo
+26.4912 	EXP 	unnamed Rect: fillColor = (101, 136, 58)
+26.4912 	EXP 	unnamed Rect: fillColor = (112, 136, 55)
+27.5018 	EXP 	Device response: <KeyPress from None: t=27.501013500004774, value=d, duration=None>
+27.5021 	DATA 	Keypress: d
+27.9977 	DATA 	trial 3 salvo
+28.5099 	EXP 	unnamed Rect: fillColor = (152, 143, 48)
+28.5099 	EXP 	unnamed Rect: fillColor = (137, 139, 50)
+29.5305 	EXP 	Device response: <KeyPress from None: t=29.529100000014296, value=d, duration=None>
+29.5308 	DATA 	Keypress: d
+30.0333 	DATA 	trial 4 salvo
+30.5452 	EXP 	unnamed Rect: fillColor = (112, 136, 55)
+30.5452 	EXP 	unnamed Rect: fillColor = (124, 137, 52)
+31.4466 	EXP 	Device response: <KeyPress from None: t=31.445706500002416, value=d, duration=None>
+31.4469 	DATA 	Keypress: d
+31.9493 	DATA 	trial 5 salvo
+32.4639 	EXP 	unnamed Rect: fillColor = (112, 136, 55)
+32.4639 	EXP 	unnamed Rect: fillColor = (101, 136, 58)
+33.3339 	EXP 	Device response: <KeyPress from None: t=33.33305050001945, value=d, duration=None>
+33.3343 	DATA 	Keypress: d
+33.8347 	DATA 	trial 6 salvo
+34.3495 	EXP 	unnamed Rect: fillColor = (212, 170, 46)
+34.3495 	EXP 	unnamed Rect: fillColor = (221, 178, 50)
+35.5214 	EXP 	Device response: <KeyPress from None: t=35.521174900000915, value=d, duration=None>
+35.5217 	DATA 	Keypress: d
+36.0202 	DATA 	trial 7 salvo
+36.5342 	EXP 	unnamed Rect: fillColor = (152, 143, 48)
+36.5342 	EXP 	unnamed Rect: fillColor = (168, 148, 46)
+37.1917 	EXP 	Device response: <KeyPress from None: t=37.19118819999858, value=d, duration=None>
+37.1920 	DATA 	Keypress: d
+37.6900 	DATA 	trial 8 salvo
+38.2031 	EXP 	unnamed Rect: fillColor = (221, 178, 50)
+38.2031 	EXP 	unnamed Rect: fillColor = (214, 165, 47)
+39.1577 	EXP 	Device response: <KeyPress from None: t=39.157273299992085, value=d, duration=None>
+39.1579 	DATA 	Keypress: d
+39.6577 	DATA 	trial 9 salvo
+40.1716 	EXP 	unnamed Rect: fillColor = (136, 90, 39)
+40.1716 	EXP 	unnamed Rect: fillColor = (150, 100, 40)
+41.1587 	EXP 	Device response: <KeyPress from None: t=41.15800799999852, value=d, duration=None>
+41.1589 	DATA 	Keypress: d
+41.6593 	DATA 	trial 10 salvo
+42.1740 	EXP 	unnamed Rect: fillColor = (221, 178, 50)
+42.1740 	EXP 	unnamed Rect: fillColor = (214, 165, 47)
+43.8733 	EXP 	Device response: <KeyPress from None: t=43.871729300008155, value=i, duration=None>
+43.8740 	DATA 	Keypress: i
+44.3796 	DATA 	trial 11 salvo
+44.8936 	EXP 	unnamed Rect: fillColor = (178, 123, 41)
+44.8936 	EXP 	unnamed Rect: fillColor = (191, 136, 42)
+45.3741 	EXP 	Device response: <KeyPress from None: t=45.37363820002065, value=i, duration=None>
+45.3749 	DATA 	Keypress: i
+45.8818 	DATA 	trial 12 salvo
+46.3950 	EXP 	unnamed Rect: fillColor = (203, 150, 44)
+46.3950 	EXP 	unnamed Rect: fillColor = (214, 165, 47)
+46.9681 	EXP 	Device response: <KeyPress from None: t=46.96741889999248, value=o, duration=None>
+46.9683 	DATA 	Keypress: o
+47.1564 	EXP 	Device response: <KeyPress from None: t=46.96741889999248, value=o, duration=0.18816920000244863>
+48.2178 	EXP 	Device response: <KeyPress from None: t=48.217535400006454, value=i, duration=None>
+48.2181 	DATA 	Keypress: i
+48.7169 	DATA 	trial 13 salvo
+49.2309 	EXP 	unnamed Rect: fillColor = (199, 162, 44)
+49.2309 	EXP 	unnamed Rect: fillColor = (212, 170, 46)
+50.6320 	DATA 	Keypress: d
+50.6324 	EXP 	Device response: <KeyPress from None: t=50.63153529999545, value=d, duration=None>
+51.1356 	DATA 	trial 14 salvo
+51.6506 	EXP 	unnamed Rect: fillColor = (178, 123, 41)
+51.6506 	EXP 	unnamed Rect: fillColor = (191, 136, 42)
+52.3524 	EXP 	Device response: <KeyPress from None: t=52.35160620001261, value=d, duration=None>
+52.3527 	DATA 	Keypress: d
+52.8540 	DATA 	trial 15 salvo
+53.3687 	EXP 	unnamed Rect: fillColor = (137, 139, 50)
+53.3687 	EXP 	unnamed Rect: fillColor = (152, 143, 48)
+54.1780 	EXP 	Device response: <KeyPress from None: t=54.177626300021075, value=i, duration=None>
+54.1784 	DATA 	Keypress: i
+54.6734 	DATA 	trial 16 salvo
+55.1875 	EXP 	unnamed Rect: fillColor = (100, 66, 38)
+55.1875 	EXP 	unnamed Rect: fillColor = (111, 73, 39)
+55.8721 	EXP 	Device response: <KeyPress from None: t=55.871613099996466, value=d, duration=None>
+55.8725 	DATA 	Keypress: d
+56.3747 	DATA 	trial 17 salvo
+56.8887 	EXP 	unnamed Rect: fillColor = (111, 73, 39)
+56.8887 	EXP 	unnamed Rect: fillColor = (123, 81, 39)
+57.5180 	EXP 	Device response: <KeyPress from None: t=57.517627499997616, value=d, duration=None>
+57.5183 	DATA 	Keypress: d
+58.0116 	DATA 	trial 18 salvo
+58.5241 	EXP 	unnamed Rect: fillColor = (184, 154, 45)
+58.5241 	EXP 	unnamed Rect: fillColor = (199, 162, 44)
+59.5461 	EXP 	Device response: <KeyPress from None: t=59.54579350000131, value=d, duration=None>
+59.5464 	DATA 	Keypress: d
+60.0449 	DATA 	trial 19 salvo
+60.5594 	EXP 	unnamed Rect: fillColor = (164, 111, 40)
+60.5594 	EXP 	unnamed Rect: fillColor = (150, 100, 40)
+61.1943 	DATA 	Keypress: d
+61.1959 	EXP 	Device response: <KeyPress from None: t=61.1939057999989, value=d, duration=None>
+61.6969 	DATA 	trial 20 salvo
+62.2110 	EXP 	unnamed Rect: fillColor = (123, 81, 39)
+62.2110 	EXP 	unnamed Rect: fillColor = (136, 90, 39)
+62.8064 	EXP 	Device response: <KeyPress from None: t=62.805873700010125, value=d, duration=None>
+62.8068 	DATA 	Keypress: d
+63.2983 	DATA 	trial 21 salvo
+63.8125 	EXP 	unnamed Rect: fillColor = (168, 148, 46)
+63.8125 	EXP 	unnamed Rect: fillColor = (184, 154, 45)
+64.5164 	DATA 	Keypress: d
+64.5169 	EXP 	Device response: <KeyPress from None: t=64.51608480000868, value=d, duration=None>
+65.0199 	DATA 	trial 22 salvo
+65.5310 	EXP 	unnamed Rect: fillColor = (168, 148, 46)
+65.5310 	EXP 	unnamed Rect: fillColor = (184, 154, 45)
+66.4286 	EXP 	Device response: <KeyPress from None: t=66.42787300000782, value=d, duration=None>
+66.4290 	DATA 	Keypress: d
+66.9355 	DATA 	trial 23 salvo
+67.4495 	EXP 	unnamed Rect: fillColor = (203, 150, 44)
+67.4495 	EXP 	unnamed Rect: fillColor = (191, 136, 42)
+67.9681 	DATA 	Keypress: d
+67.9689 	EXP 	Device response: <KeyPress from None: t=67.96793440001784, value=d, duration=None>
+68.4701 	DATA 	trial 24 salvo
+68.9846 	EXP 	unnamed Rect: fillColor = (212, 170, 46)
+68.9846 	EXP 	unnamed Rect: fillColor = (199, 162, 44)
+69.4164 	EXP 	Device response: <KeyPress from None: t=69.41608830000041, value=d, duration=None>
+69.4168 	DATA 	Keypress: d
+69.9217 	DATA 	trial 25 salvo
+70.4359 	EXP 	unnamed Rect: fillColor = (212, 170, 46)
+70.4359 	EXP 	unnamed Rect: fillColor = (221, 178, 50)
+70.8688 	EXP 	Device response: <KeyPress from None: t=70.86799880000763, value=d, duration=None>
+70.8692 	DATA 	Keypress: d
+71.3731 	DATA 	trial 26 salvo
+71.8880 	EXP 	unnamed Rect: fillColor = (124, 137, 52)
+71.8880 	EXP 	unnamed Rect: fillColor = (112, 136, 55)
+72.6066 	EXP 	Device response: <KeyPress from None: t=72.60605790000409, value=d, duration=None>
+72.6069 	DATA 	Keypress: d
+73.1099 	DATA 	trial 27 salvo
+73.6236 	EXP 	unnamed Rect: fillColor = (203, 150, 44)
+73.6236 	EXP 	unnamed Rect: fillColor = (214, 165, 47)
+74.9365 	EXP 	Device response: <KeyPress from None: t=74.93618020002032, value=d, duration=None>
+74.9368 	DATA 	Keypress: d
+75.4273 	DATA 	trial 28 salvo
+75.9417 	EXP 	unnamed Rect: fillColor = (150, 100, 40)
+75.9417 	EXP 	unnamed Rect: fillColor = (136, 90, 39)
+76.9105 	EXP 	Device response: <KeyPress from None: t=76.9102230000135, value=d, duration=None>
+76.9108 	DATA 	Keypress: d
+77.4146 	DATA 	trial 29 salvo
+77.9269 	EXP 	unnamed Rect: fillColor = (199, 162, 44)
+77.9269 	EXP 	unnamed Rect: fillColor = (184, 154, 45)
+78.5546 	DATA 	Keypress: d
+78.5562 	EXP 	Device response: <KeyPress from None: t=78.55425590000232, value=d, duration=None>
+79.0493 	DATA 	trial 30 salvo
+79.5623 	EXP 	unnamed Rect: fillColor = (168, 148, 46)
+79.5623 	EXP 	unnamed Rect: fillColor = (152, 143, 48)
+80.1930 	EXP 	Device response: <KeyPress from None: t=80.19225140000344, value=d, duration=None>
+80.1932 	DATA 	Keypress: d
+80.7005 	DATA 	trial 31 salvo
+81.2139 	EXP 	unnamed Rect: fillColor = (124, 137, 52)
+81.2139 	EXP 	unnamed Rect: fillColor = (137, 139, 50)
+81.7871 	DATA 	Keypress: d
+81.7894 	EXP 	Device response: <KeyPress from None: t=81.78646679999656, value=d, duration=None>
+82.2841 	DATA 	trial 32 salvo
+82.7989 	EXP 	unnamed Rect: fillColor = (137, 139, 50)
+82.7989 	EXP 	unnamed Rect: fillColor = (152, 143, 48)
+83.2731 	DATA 	Keypress: d
+83.2753 	EXP 	Device response: <KeyPress from None: t=83.27254960002028, value=d, duration=None>
+83.7696 	DATA 	trial 33 salvo
+84.2837 	EXP 	unnamed Rect: fillColor = (164, 111, 40)
+84.2837 	EXP 	unnamed Rect: fillColor = (178, 123, 41)
+84.7526 	EXP 	Device response: <KeyPress from None: t=84.75243330001831, value=d, duration=None>
+84.7530 	DATA 	Keypress: d
+85.2556 	DATA 	trial 34 salvo
+85.7688 	EXP 	unnamed Rect: fillColor = (191, 136, 42)
+85.7688 	EXP 	unnamed Rect: fillColor = (178, 123, 41)
+86.2889 	DATA 	Keypress: d
+86.2905 	EXP 	Device response: <KeyPress from None: t=86.28848920000019, value=d, duration=None>
+86.7889 	DATA 	trial 35 salvo
+87.3030 	EXP 	unnamed Rect: fillColor = (124, 137, 52)
+87.3030 	EXP 	unnamed Rect: fillColor = (137, 139, 50)
+87.9274 	EXP 	Device response: <KeyPress from None: t=87.92646400001831, value=d, duration=None>
+87.9277 	DATA 	Keypress: d
+88.4239 	DATA 	trial 36 salvo
+88.9383 	EXP 	unnamed Rect: fillColor = (221, 178, 50)
+88.9383 	EXP 	unnamed Rect: fillColor = (212, 170, 46)
+89.5180 	EXP 	Device response: <KeyPress from None: t=89.5165960000013, value=d, duration=None>
+89.5187 	DATA 	Keypress: d
+90.0089 	DATA 	trial 37 salvo
+90.5231 	EXP 	unnamed Rect: fillColor = (199, 162, 44)
+90.5231 	EXP 	unnamed Rect: fillColor = (212, 170, 46)
+90.9789 	EXP 	Device response: <KeyPress from None: t=90.97853389999364, value=d, duration=None>
+90.9793 	DATA 	Keypress: d
+91.4769 	DATA 	trial 38 salvo
+91.9926 	EXP 	unnamed Rect: fillColor = (164, 111, 40)
+91.9926 	EXP 	unnamed Rect: fillColor = (150, 100, 40)
+92.5709 	EXP 	Device response: <KeyPress from None: t=92.5706027999986, value=d, duration=None>
+92.5714 	DATA 	Keypress: d
+93.0621 	DATA 	trial 39 salvo
+93.5762 	EXP 	unnamed Rect: fillColor = (136, 90, 39)
+93.5762 	EXP 	unnamed Rect: fillColor = (123, 81, 39)
+94.5830 	EXP 	Device response: <KeyPress from None: t=94.58266060001915, value=d, duration=None>
+94.5833 	DATA 	Keypress: d
+95.0807 	DATA 	trial 40 salvo
+95.5951 	EXP 	unnamed Rect: fillColor = (184, 154, 45)
+95.5951 	EXP 	unnamed Rect: fillColor = (168, 148, 46)
+95.9973 	EXP 	Device response: <KeyPress from None: t=95.9966006000177, value=d, duration=None>
+95.9976 	DATA 	Keypress: d
+96.4990 	DATA 	trial 41 salvo
+97.0133 	EXP 	unnamed Rect: fillColor = (178, 123, 41)
+97.0133 	EXP 	unnamed Rect: fillColor = (164, 111, 40)
+97.3930 	EXP 	Device response: <KeyPress from None: t=97.39269820001209, value=d, duration=None>
+97.3933 	DATA 	Keypress: d
+97.8850 	DATA 	trial 42 salvo
+98.3981 	EXP 	unnamed Rect: fillColor = (191, 136, 42)
+98.3981 	EXP 	unnamed Rect: fillColor = (203, 150, 44)
+98.7049 	EXP 	Device response: <KeyPress from None: t=98.70470210001804, value=d, duration=None>
+98.7052 	DATA 	Keypress: d
+99.2020 	DATA 	trial 43 salvo
+99.7158 	EXP 	unnamed Rect: fillColor = (101, 136, 58)
+99.7158 	EXP 	unnamed Rect: fillColor = (112, 136, 55)
+100.0090 	EXP 	Device response: <KeyPress from None: t=100.00879890000215, value=d, duration=None>
+100.0095 	DATA 	Keypress: d
+100.5039 	DATA 	trial 44 salvo
+101.0173 	EXP 	unnamed Rect: fillColor = (203, 150, 44)
+101.0173 	EXP 	unnamed Rect: fillColor = (191, 136, 42)
+101.5850 	EXP 	Device response: <KeyPress from None: t=101.58485040001688, value=d, duration=None>
+101.5855 	DATA 	Keypress: d
+102.0881 	DATA 	trial 45 salvo
+102.6023 	EXP 	unnamed Rect: fillColor = (111, 73, 39)
+102.6023 	EXP 	unnamed Rect: fillColor = (123, 81, 39)
+103.1475 	EXP 	Device response: <KeyPress from None: t=103.1468647000147, value=d, duration=None>
+103.1479 	DATA 	Keypress: d
+103.6416 	DATA 	trial 46 salvo
+104.1538 	EXP 	unnamed Rect: fillColor = (150, 100, 40)
+104.1538 	EXP 	unnamed Rect: fillColor = (164, 111, 40)
+104.5817 	EXP 	Device response: <KeyPress from None: t=104.58088059999864, value=d, duration=None>
+104.5820 	DATA 	Keypress: d
+105.0744 	DATA 	trial 47 salvo
+105.5884 	EXP 	unnamed Rect: fillColor = (137, 139, 50)
+105.5884 	EXP 	unnamed Rect: fillColor = (124, 137, 52)
+105.8951 	EXP 	Device response: <KeyPress from None: t=105.89489830000093, value=d, duration=None>
+105.8954 	DATA 	Keypress: d
+106.3925 	DATA 	trial 48 salvo
+106.9067 	EXP 	unnamed Rect: fillColor = (111, 73, 39)
+106.9067 	EXP 	unnamed Rect: fillColor = (100, 66, 38)
+107.2231 	DATA 	Keypress: d
+107.2239 	EXP 	Device response: <KeyPress from None: t=107.22286670000176, value=d, duration=None>
+107.7293 	DATA 	trial 49 salvo
+108.2411 	EXP 	unnamed Rect: fillColor = (164, 111, 40)
+108.2411 	EXP 	unnamed Rect: fillColor = (178, 123, 41)
+108.7025 	EXP 	Device response: <KeyPress from None: t=108.70102430001134, value=d, duration=None>
+108.7028 	DATA 	Keypress: d
+109.1953 	DATA 	trial 50 salvo
+109.7096 	EXP 	unnamed Rect: fillColor = (214, 165, 47)
+109.7096 	EXP 	unnamed Rect: fillColor = (221, 178, 50)
+110.0577 	EXP 	Device response: <KeyPress from None: t=110.05709950000164, value=d, duration=None>
+110.0581 	DATA 	Keypress: d
+110.5635 	DATA 	trial 51 salvo
+111.0776 	EXP 	unnamed Rect: fillColor = (136, 90, 39)
+111.0776 	EXP 	unnamed Rect: fillColor = (150, 100, 40)
+111.4101 	EXP 	Device response: <KeyPress from None: t=111.40908470001887, value=d, duration=None>
+111.4105 	DATA 	Keypress: d
+111.9147 	DATA 	trial 52 salvo
+112.4293 	EXP 	unnamed Rect: fillColor = (168, 148, 46)
+112.4293 	EXP 	unnamed Rect: fillColor = (152, 143, 48)
+112.7396 	EXP 	Device response: <KeyPress from None: t=112.73907959999633, value=d, duration=None>
+112.7400 	DATA 	Keypress: d
+113.2344 	DATA 	trial 53 salvo
+113.7468 	EXP 	unnamed Rect: fillColor = (100, 66, 38)
+113.7468 	EXP 	unnamed Rect: fillColor = (111, 73, 39)
+114.2034 	EXP 	Device response: <KeyPress from None: t=114.203173899994, value=d, duration=None>
+114.2039 	DATA 	Keypress: d
+114.7011 	DATA 	trial 54 salvo
+115.2163 	EXP 	unnamed Rect: fillColor = (123, 81, 39)
+115.2163 	EXP 	unnamed Rect: fillColor = (111, 73, 39)
+115.5961 	EXP 	Device response: <KeyPress from None: t=115.5950562999933, value=d, duration=None>
+115.5964 	DATA 	Keypress: d
+116.1024 	DATA 	trial 55 salvo
+116.6171 	EXP 	unnamed Rect: fillColor = (92, 138, 62)
+116.6171 	EXP 	unnamed Rect: fillColor = (101, 136, 58)
+116.9890 	EXP 	Device response: <KeyPress from None: t=116.98711580000236, value=d, duration=None>
+116.9894 	DATA 	Keypress: d
+117.4879 	DATA 	trial 56 salvo
+118.0016 	EXP 	unnamed Rect: fillColor = (112, 136, 55)
+118.0016 	EXP 	unnamed Rect: fillColor = (124, 137, 52)
+118.4687 	EXP 	Device response: <KeyPress from None: t=118.4672700999945, value=d, duration=None>
+118.4691 	DATA 	Keypress: d
+118.9727 	DATA 	trial 57 salvo
+119.4861 	EXP 	unnamed Rect: fillColor = (199, 162, 44)
+119.4861 	EXP 	unnamed Rect: fillColor = (184, 154, 45)
+119.7817 	DATA 	Keypress: d
+119.7840 	EXP 	Device response: <KeyPress from None: t=119.7813107999973, value=d, duration=None>
+120.2898 	DATA 	trial 58 salvo
+120.8042 	EXP 	unnamed Rect: fillColor = (101, 136, 58)
+120.8042 	EXP 	unnamed Rect: fillColor = (92, 138, 62)
+121.2678 	DATA 	Keypress: d
+121.2694 	EXP 	Device response: <KeyPress from None: t=121.26733770000283, value=d, duration=None>
+121.7745 	DATA 	trial 59 salvo
+122.2888 	EXP 	unnamed Rect: fillColor = (214, 165, 47)
+122.2888 	EXP 	unnamed Rect: fillColor = (203, 150, 44)
+122.7782 	EXP 	Device response: <KeyPress from None: t=122.77735069999471, value=d, duration=None>
+122.7785 	DATA 	Keypress: d
+123.2779 	DATA 	trial 60 salvo
+123.2780 	EXP 	Experimento finalizado com sucesso.
+123.2894 	EXP 	unnamed TextStim: height = np.float64(0.8)
+123.2894 	EXP 	unnamed TextStim: height = np.float64(0.8)
+123.2894 	EXP 	unnamed TextStim: height = np.float64(0.8)
+123.2894 	EXP 	unnamed TextStim: text = 'Experimento finalizado!\n\nObrigado por participar.\n\nPressione ESPAÇO para sair.'
+124.6162 	DATA 	Keypress: space
