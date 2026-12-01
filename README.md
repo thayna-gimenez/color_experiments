@@ -8,9 +8,11 @@ Este projeto contém três programas feitos em Python + PsychoPy:
 2. **Nomeação de cores**: o participante vê uma cor, escolhe uma de seis categorias e indica sua confiança na resposta (63 trials).
 3. **Calibração**: confere a apresentação na tela (tempo dos quadros, tamanho, posição e cores dos estímulos).
 
----
+<br>
 
-## 1. Instalação
+## 1. Uso no Windows
+
+### Instalação
 
 Instale o **PsychoPy Standalone**, em <https://www.psychopy.org/download.html>. Ele já inclui o Python e todas as bibliotecas usadas pelo projeto (psychopy, numpy e pandas). Após finalizar a instalação, confira se este arquivo existe:
 
@@ -20,6 +22,7 @@ C:\Program Files\PsychoPy\python.exe
 
 Se o PsychoPy foi instalado em outra pasta, veja a seção 2.
 
+---
 ### Copiar o projeto
 
 Copie esse repositório inteiro para o computador. Prefira um caminho sem acentos e sem espaços, por exemplo:
@@ -27,7 +30,7 @@ Copie esse repositório inteiro para o computador. Prefira um caminho sem acento
 ```
 C:\experimentos\color_experiments
 ```
-
+---
 ### Antes da coleta: perfil do monitor
 
 Abra o PsychoPy, vá em **Ferramentas → Monitor Center** e crie um monitor com o mesmo nome definido em `common/config.py` (por padrão, `monitor_coleta`). Preencha a largura da tela, a distância de visualização, a resolução e a calibração de gama.
@@ -35,8 +38,7 @@ Abra o PsychoPy, vá em **Ferramentas → Monitor Center** e crie um monitor com
 Para testes, isso pode ser pulado: o programa avisa que o monitor não está calibrado e continua.
 
 ---
-
-## 2. Execução
+### Execução
 
 Dê dois cliques no arquivo `.bat` do programa desejado, dentro da pasta `color_experiments`:
 
@@ -54,7 +56,46 @@ cd /d "%~dp0"
 "C:\Program Files\PsychoPy\python.exe" -m discrimination.main
 pause
 ```
+<br>
+
+## 2. Uso no Mac
+
+### Instalação
+
+1. Baixe a versão para macOS do **PsychoPy Standalone** (arquivo `.dmg`) e arraste o PsychoPy para a pasta **Aplicativos**.
+2. Confira se o Python do PsychoPy está neste caminho:
+   ```
+   /Applications/PsychoPy.app/Contents/MacOS/python
+   ```
+   Para verificar: clique com o botão direito em PsychoPy (em Aplicativos) → **Mostrar Conteúdo do Pacote** → `Contents/MacOS`.
 ---
+### Execução
+
+No Mac, os `.bat` não funcionam. Use o arquivo `.command`, que fica na mesma pasta e também abre com dois cliques:
+
+| Arquivo | Programa |
+|---|---|
+| `iniciar_discriminacao.command` | Discriminação cromática |
+
+Cada `.command` tem este formato (corrija a terceira linha se o PsychoPy estiver em outro lugar):
+
+```bash
+#!/bin/bash
+cd "$(dirname "$0")"
+"/Applications/PsychoPy.app/Contents/MacOS/python" -m naming.main
+read -p "Pressione Enter para fechar..."
+```
+---
+### Problemas comuns no Mac
+
+| Problema | Solução |
+|---|---|
+| O `.command` não abre ou diz "permissão negada" | Rode `chmod +x` no arquivo (veja acima). |
+| As teclas não fazem o trial avançar | Ative o Terminal em **Monitoramento de Entrada** e reabra o Terminal. |
+| Os estímulos aparecem com metade ou o dobro do tamanho | Use a resolução nativa da tela Retina em `config.py` e no Monitor Center. |
+| As cores parecem diferentes de outra tela | Desative True Tone, Night Shift e Brilho automático. |
+
+<br>
 
 ## 3. Como é uma sessão
 
@@ -76,7 +117,7 @@ Teclas diferentes dessas são ignoradas.
 
 Se a sessão for interrompida (ESC, erro ou queda de energia), os trials já respondidos ficam salvos.
 
----
+<br>
 
 ## 4. Onde ficam os resultados
 
@@ -93,7 +134,7 @@ Na nomeação, os nomes trocam `discrimination` por `naming`.
 
 **O programa nunca sobrescreve dados.** Se já existirem dados de um ID naquele experimento, o cadastro pede outro ID. Para repetir um teste com o mesmo ID, apague antes os arquivos dele em `data/`.
 
----
+<br>
 
 ## 5. Estrutura das pastas
 
@@ -101,14 +142,13 @@ Na nomeação, os nomes trocam `discrimination` por `naming`.
 color_experiments/
 ├── common/            módulos usados pelos dois experimentos
 ├── discrimination/    programa de discriminação
-├── naming/            programa de nomeação
 ├── stimuli/           arquivos de estímulos
 ├── data/              dados dos participantes (gerada pelo programa)
 ├── logs/              logs das sessões (gerada pelo programa)
 ├── iniciar_*.bat      atalhos para rodar cada programa
 └── README.md          este arquivo
 ```
-
+---
 ### `common/` — módulos compartilhados
 
 | Arquivo | O que contém |
@@ -120,6 +160,7 @@ color_experiments/
 | `randomization.py` | Sorteia a sequência de trials a partir da seed e grava o arquivo de randomização. |
 | `data.py` | Grava os dados trial a trial e cria os logs. |
 
+---
 ### `discrimination/` — Programa 1
 
 | Arquivo | O que contém |
@@ -127,12 +168,7 @@ color_experiments/
 | `main.py` | Sequência da sessão: cadastro → instruções → treino → 60 trials → fim. |
 | `trial.py` | Um trial: fixação (500 ms) → par de cores → resposta → intervalo (500 ms). |
 
-### `naming/` — Programa 2
-
-| Arquivo | O que contém |
-|---|---|
-| `main.py` | Sequência da sessão: cadastro → instruções → treino → 63 trials → fim. |
-| `trial.py` | Um trial: fixação (1000 ms) → cor + "Que cor é esta?" → categoria → confiança. |
+---
 
 ### `stimuli/`
 
@@ -144,7 +180,7 @@ O arquivo tem as colunas: `Stimulus_ID, J', a', b', RGB_R, RGB_G, RGB_B, stimulu
 
 > **Atenção:** os valores atuais do arquivo são **fictícios**, apenas para teste.
 
----
+<br>
 
 ## 6. Tarefas comuns
 
