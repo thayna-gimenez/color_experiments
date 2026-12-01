@@ -23,7 +23,7 @@ BREAK_TIME = 0.5
 
 # Teclas
 EXIT_KEY = "escape"
-DISCRIMATION_KEYS = {"i": "IGUAIS", "d": "DIFERENTES"}
+DISCRIMINATION_KEYS = {"i": "IGUAIS", "d": "DIFERENTES"}
 NAMING_KEYS = {
     "1": "Verde",
     "2": "Oliva",

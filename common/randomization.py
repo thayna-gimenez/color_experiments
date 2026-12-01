@@ -3,7 +3,7 @@
 
 import csv
 import numpy as np
-from stimuli import adjacent_stimuli
+from common.stimuli import adjacent_stimuli
 
 # Sorteia uma seed nova (número inteiro).
 def new_seed():
@@ -62,8 +62,11 @@ def naming_sequence(stimuli, seed, repetitions):
 # Grava a sequência em um arquivo CSV (ex.: data/P001_discrimination_randomization.csv).
 # Esse arquivo é definido em data.py, na função randomization_path().
 def save_sequence(trials, seed, path):
+    columns = ["trial", "pair_id", "stimulus_A", "stimulus_B",
+           "repetition", "position_A", "position_B", "seed"]
+    
     with open(path, "w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=list(trials[0].keys()))
+        writer = csv.DictWriter(f, fieldnames=columns)
         writer.writeheader()
         for trial in trials:
             writer.writerow({**trial, "seed": seed})

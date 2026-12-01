@@ -26,10 +26,14 @@ NAMING_COLUMNS = [
 ]
 
 # Cria o caminho do arquivo de dados para o participante e seu respectivo experimento.
+# Contém os dados de cada trial, gravados um por vez, à medida que o participante responde.
+# Repete as colunas da sequência e acrescenta as respostas do participante, tempo de reação, timestamp e versão do programa.
 def data_path(participant_id, experiment):
     return Path(config.DATA_FOLDER) / f"{participant_id}_{experiment}_data.csv"
 
 # Cria o caminho do arquivo de randomização para o participante e seu respectivo experimento.
+# Contém a ordem dos 60 trials, qual par aparece em cada um, a repetição e o lado de cada estímulo e a seed. 
+# Não tem nenhuma resposta, porque o participante ainda não fez nada quando ele é criado. É para poder reproduzir a mesma sequência de trials desse participante depois.
 def randomization_path(participant_id, experiment):
     return Path(config.DATA_FOLDER) / f"{participant_id}_{experiment}_randomization.csv"
 
@@ -75,7 +79,7 @@ def begin_logging(participant_id, experiment):
     log_file = f"{participant_id}_{experiment}_{datetime.now():%Y%m%d-%H%M%S}.log"
 
     logging.LogFile(str(folder / log_file), level=logging.EXP, filemode="w")
-    logging.exp(f"Sessão iniciada: {participant_id} | {experiment} | versão {config.VERSAO}")
+    logging.exp(f"Sessão iniciada: {participant_id} | {experiment} | versão {config.VERSION}")
 
 # Finaliza sessão quando o usuário pressiona a tecla ESC.
 # Gera um aviso no log e encerra o programa.

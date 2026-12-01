@@ -7,16 +7,16 @@ from psychopy import core, visual, event, monitors
 from common import config
 
 class Display:
-    def __init__(self, full_screen=config.TELA_CHEIA):
-        monitor = monitors.Monitor(config.NOME_MONITOR, 
-                                   width=config.LARGURA_CM, 
-                                   distance=config.DISTANCIA_CM)
-        monitor.setSizePix(config.RESOLUCAO)
+    def __init__(self, full_screen=config.FULL_SCREEN):
+        monitor = monitors.Monitor(config.MONITOR_NAME, 
+                                   width=config.WIDTH_CM, 
+                                   distance=config.DISTANCE_CM)
+        monitor.setSizePix(config.RESOLUTION)
         
         self.window = visual.Window(
-            size=config.RESOLUCAO,
+            size=config.RESOLUTION,
             monitor=monitor,
-            color=config.COR_FUNDO,
+            color=config.BACKGROUND_COLOR,
             fullscr=full_screen,
             units="deg",
             colorSpace="rgb255"
@@ -32,17 +32,17 @@ class Display:
 
         # Objetos visuais criados uma única vez
         self.fixation = visual.TextStim(self.window, text="+", height=1.0,
-                                       color=config.COR_TEXTO, colorSpace="rgb255")
+                                       color=config.TEXT_COLOR, colorSpace="rgb255")
         self.text = visual.TextStim(self.window, text="", height=0.8, wrapWidth=30,
-                                     color=config.COR_TEXTO, colorSpace="rgb255")
+                                     color=config.TEXT_COLOR, colorSpace="rgb255")
         self.question = visual.TextStim(self.window, text="", height=0.8, pos=(0, -4),
-                                        color=config.COR_TEXTO, colorSpace="rgb255")
+                                        color=config.TEXT_COLOR, colorSpace="rgb255")
         self.center = self.square(0)
-        self.left = self.square(-config.SEPARACAO_PAR / 2)
-        self.right = self.square(config.SEPARACAO_PAR / 2)
+        self.left = self.square(-config.SEPARATION_DIST / 2)
+        self.right = self.square(config.SEPARATION_DIST / 2)
 
     def square(self, x):
-        return visual.Rect(self.window, width=config.TAMANHO_ESTIMULO, height=config.TAMANHO_ESTIMULO,
+        return visual.Rect(self.window, width=config.STIMULI_SIZE, height=config.STIMULI_SIZE,
                             pos=(x, 0), lineColor=None, colorSpace="rgb255")
 
     # Mostra o que 'desenhar' produz durante um número exato de quadros.
@@ -110,17 +110,17 @@ if __name__ == "__main__":
     # Para nomeação dos estímulos, mostra o ID e a cor em RGB255.
     # Fixação de 1 segundo, estímulo, espera por tecla e intervalo de 0.5 segundos.
     for est in stimuli:
-        display.fixate_for(1.0)
+        display.fixate_for(config.NAMING_TIME)
         display.show_stimulus(est, question=f"{est.id}  {est.rgb}")
         event.waitKeys(keyList=["space"])
-        display.blank_for(0.5)
+        display.blank_for(config.BREAK_TIME)
 
     # Para discriminação dos estímulos, mostra pares de estímulos lado a lado.
     # Fixação de 0.5 segundos, estímulos, espera por tecla e intervalo de 0.5 segundos.
     for sti1, sti2 in adjacent_stimuli(stimuli):
-        display.fixate_for(config.FIXACAO_DISCRIMINACAO)
+        display.fixate_for(config.DISCRIMINATION_TIME)
         display.show_pair(sti1, sti2)
         event.waitKeys(keyList=["space"])
-        display.blank_for(config.INTERVALO_TRIALS)
+        display.blank_for(config.BREAK_TIME)
 
     display.close()
